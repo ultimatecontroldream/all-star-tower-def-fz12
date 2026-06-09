@@ -1,4 +1,4 @@
-#  
+#  stealth all star tower defense Script offers the most advanced all star tower defense Script, with unlimited stamina and undetectable. Perfect for
 
 
 
